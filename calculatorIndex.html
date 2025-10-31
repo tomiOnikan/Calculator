@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>Calculator</title>
+            <link rel="stylesheet" href="style.css"/>
+            <script src="script.js"></script>
+        </head>
+        <body>
+            <header>Calculator</header>
+            <main>
+                <div class="container">
+                    <div class="ui">
+                        <div class="panel text">
+                            <p id="equation">1000</p>
+                            <p id="output">0</p>
+                        </div>
+                        <div class="panel">
+                            <button onclick="clearAll()" id="erase" class="btn especial">AC</button>
+                            <button style="display:none; font-weight: bold; transform:scaleX(-1);" id="delete" onclick="clearLast()" class="btn especial">&#8998;</button>
+                            <button onclick="flipSign()" class="btn especial">+/-</button>
+                            <button onclick="percentage()" class="btn especial">%</button>
+                            <button id="divide" onclick="AddOperator(divide)" value="divide" class="btn operator">÷</button>
+                        </div>
+                        <div class="panel">
+                            <button id="7" onclick="AddEquation(7)" value="7" class="btn number">7</button>
+                            <button id="8" onclick="AddEquation(8)" value="8" class="btn number">8</button>
+                            <button id="9" onclick="AddEquation(9)" value="9" class="btn number">9</button>
+                            <button id="multiply" onclick="AddOperator(multiply)" value="multiply" class="btn operator">x</button>
+                        </div>
+                        <div class="panel">
+                            <button id="4" onclick="AddEquation(4)" value="4" class="btn number">4</button>
+                            <button id="5" onclick="AddEquation(5)" value="5" class="btn number">5</button>
+                            <button id="6" onclick="AddEquation(6)" value="6" class="btn number">6</button>
+                            <button id="subtract" onclick="AddOperator(subtract)" value="subtract" class="btn operator">-</button>
+                        </div>
+                        <div class="panel">
+                            <button id="1" onclick="AddEquation(1)" value="1" class="btn number">1</button>
+                            <button id="2" onclick="AddEquation(2)" value="2" class="btn number">2</button>
+                            <button id="3" onclick="AddEquation(3)" value="3" class="btn number">3</button>
+                            <button id="addition" onclick="AddOperator(addition)" value="addition" class="btn operator">+</button>
+                        </div>
+                        <div class="panel">
+                            <button class="btn number">&#128425;</button>
+                            <button id="0" onclick="AddEquation(0)" value="0" class="btn number">0</button>
+                            <button id="10" onclick="AddEquation(10)" value="." class="btn decimal">.</button>
+                            <button onclick="equals()" class="btn operator">=</button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </body>
+    </html>

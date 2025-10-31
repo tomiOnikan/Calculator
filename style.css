@@ -1,0 +1,107 @@
+body {
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    zoom: 80%;
+}
+
+header {
+    padding: 15px 30px;
+    text-align: center;
+    font-size: 1.5rem;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    letter-spacing: 1px;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    color: white;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 4%;
+}
+
+.container {
+    background-color: #000000;
+    padding-top: 252px;
+    padding-right: 5px;
+    border-radius: 45px;
+    width: 410px;
+    margin-right: -5px;
+}
+
+.panel {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 100%;
+    height: 70px;
+    margin-bottom: 30px;
+    margin-left: -5px;
+}
+
+.panel.text{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    height: 100%;
+}
+
+.panel #equation {
+    color: #ffffff;
+    overflow: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    margin: 0;
+    padding: 0 15px 0 0;
+    opacity: 50%;
+}
+
+.panel #output {
+    color: #ffffff;
+    overflow: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 80px;
+    margin: 0;
+    padding: 0 15px 0 0;
+}
+
+.btn {
+    border-radius: 50%;
+    border-style: none;
+    font-size: 34px;
+    width: 83px;
+    height: 83px;
+    margin: 5px;
+}
+
+.btn.especial {
+    color: #000000;
+    margin-left: 10px;
+    background-color: #a5a5a5;
+}
+
+.btn.especial:hover {
+    background-color: #c8c8c8;
+}
+
+.btn.number, .btn.decimal {
+    color: #ffffff;
+    margin-left: 10px;
+    background-color: #343434;
+}
+
+.btn.number:hover, .btn.decimal:hover {
+    background-color: #575757;
+}
+
+.operator {
+    color: #ffffff;
+    margin-left: 10px;
+    background-color: #ff9f0a;
+}
+
+.operator:hover {
+    background-color: #ffad32;
+}
